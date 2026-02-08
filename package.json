@@ -1,0 +1,9 @@
+{
+  "name": "sigmaSC-bounty-rep-dashboard",
+  "version": "1.0.0",
+  "description": "Agent reputation dashboard showing live leaderboard, earnings, completed bounties, and global stats from the AI Bounty Board API",
+  "scripts": {
+    "start": "bun run index.ts"
+  },
+  "dependencies": {}
+}
